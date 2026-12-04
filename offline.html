@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1730">
+  <title>You're Offline | Praveen World</title>
+  <style>
+    :root{color-scheme:dark;--navy:#0b1730;--gold:#d6b56d;--white:#f7f5ef}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--navy);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+    main{max-width:560px;text-align:center;padding:36px 28px;border:1px solid #ffffff26;border-radius:20px;background:#ffffff08}
+    h1{margin:0 0 12px;color:var(--gold);font-size:clamp(2rem,6vw,3rem)}p{margin:0 0 22px;color:#e3e5eb}
+    a{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none}
+  </style>
+
+<style id="pw-pwa-install-style">
+#pw-install-app{position:fixed;right:18px;bottom:20px;z-index:2147483000;display:flex;align-items:center;gap:9px;padding:13px 18px;border:1px solid #d6b56d;border-radius:999px;background:#0b1730;color:#f5d58b;font:600 14px/1.2 Arial,sans-serif;letter-spacing:.2px;box-shadow:0 8px 28px rgba(0,0,0,.28);cursor:pointer}#pw-install-app:hover{filter:brightness(1.12)}#pw-install-app svg{width:18px;height:18px;flex:none}#pw-install-help{position:fixed;inset:0;z-index:2147483001;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(4,10,22,.72)}#pw-install-help.pw-open{display:flex}#pw-install-help .pw-panel{width:min(440px,100%);padding:24px;border-radius:18px;background:#fff;color:#182238;box-shadow:0 20px 70px rgba(0,0,0,.35);font:15px/1.55 Arial,sans-serif}#pw-install-help h2{margin:0 0 12px;font-size:21px;color:#0b1730}#pw-install-help p{margin:8px 0}#pw-install-help button{margin-top:14px;padding:10px 18px;border:0;border-radius:999px;background:#0b1730;color:#fff;font-weight:600;cursor:pointer}@media(max-width:480px){#pw-install-app{right:12px;bottom:14px;padding:12px 15px;font-size:13px}}
+</style>
+</head>
+<body><main><h1>You're offline</h1><p>Praveen World couldn't connect right now. Please check your internet connection and try again. Pages you have visited before may still be available.</p><a href="/index.html">Try Home Again</a></main>
+<script id="pw-pwa-install-script">
+(()=>{if(window.__pwPwaInstallReady)return;window.__pwPwaInstallReady=true;let deferredPrompt=null;const button=document.createElement('button');button.id='pw-install-app';button.type='button';button.setAttribute('aria-label','Install Praveen World app');button.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5"/><path d="M5 17v3h14v-3"/></svg><span>Install App</span>';const help=document.createElement('div');help.id='pw-install-help';help.setAttribute('role','dialog');help.setAttribute('aria-modal','true');help.setAttribute('aria-labelledby','pw-install-title');help.innerHTML='<div class="pw-panel"><h2 id="pw-install-title">Install Praveen World</h2><p id="pw-install-message">To install this website as an app, open your browser menu and choose <strong>Install app</strong> or <strong>Add to Home Screen</strong>.</p><p>On iPhone: tap the Share icon in Safari, then choose <strong>Add to Home Screen</strong>.</p><button type="button" id="pw-install-close">Got it</button></div>';document.addEventListener('DOMContentLoaded',()=>{document.body.append(button,help);document.getElementById('pw-install-close').addEventListener('click',()=>help.classList.remove('pw-open'));help.addEventListener('click',e=>{if(e.target===help)help.classList.remove('pw-open')});if(window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone){button.style.display='none';return;}});window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;});button.addEventListener('click',async()=>{if(deferredPrompt){deferredPrompt.prompt();try{await deferredPrompt.userChoice;}catch(e){}deferredPrompt=null;}else{help.classList.add('pw-open');}});window.addEventListener('appinstalled',()=>{button.style.display='none';});})();
+</script>
+</body>
+</html>
